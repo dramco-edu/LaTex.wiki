@@ -1,4 +1,8 @@
 
+Cite author with citation to paper:
+```latex
+\renewcommand{\citeauthor}[1]{\citeauthor{#1}~\cite{#1}}
+```
 
 Reference tables, figures and sections according to the conventions
 ```latex
