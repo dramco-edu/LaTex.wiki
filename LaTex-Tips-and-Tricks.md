@@ -1,3 +1,21 @@
+### Using SI units, numbers, angles, etc
+
+It formats numbers and expressions with SI units the right way
+```latex
+\usepackage{siunitx}
+
+\num{1000}
+\num{3.45d-4}
+\ang{10}
+\si{kg.m/s^2}
+\SI{10}{\percent}
+\SI{68}{kg}
+```
+
+
+
+
+
 
 #### Cite author with citation to paper:
 ```latex
