@@ -13,6 +13,7 @@ It formats numbers and expressions with SI units the right way
 ```
 
 ### Abbreviations/Acronyms
+Use the _glossaries_ package to output the abbreviation in full when it is its first occurrence.
 
 ```latex
 \usepackage[acronym]{glossaries}
