@@ -12,6 +12,27 @@ It formats numbers and expressions with SI units the right way
 \SI{68}{kg}
 ```
 
+### Abbreviations/Acronyms
+
+```latex
+\usepackage[acronym]{glossaries}
+
+\makeglossaries
+
+\newacronym{iot}{IoT}{Internet-of-Things} % default expression for defining a new acronym
+\newacronym[plural=LPWANs,firstplural=Low-Power Wide-Area Networks (LPWANs)]{lpwan}{LPWAN}{Low-Power Wide-Area Network}
+
+\begin{document}
+\gls{iot}      % outputs (if first occurance): Internet-of-Things (IoT)
+               % outputs (else): IoT
+\glspl{lpwan}  % outputs (if first occurance): Low-Power Wide-Area Networks (LPWANs)
+               % outputs (else): LPWANs
+\acrlong{iot}  % outputs: Internet-of-Things
+\acrshort{iot} % outputs: IoT
+\acrfull{iot}  % outputs: Internet-of-Things (IoT)
+\end{document}
+```
+
 ### Using Chemical Formulas
 ```latex
 \usepackage{mhchem}
