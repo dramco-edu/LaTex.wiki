@@ -12,10 +12,12 @@ It formats numbers and expressions with SI units the right way
 \SI{68}{kg}
 ```
 
+### Using Chemical Formulas
+```latex
+\usepackage{mhchem}
 
-
-
-
+\ce{CO2}
+```
 
 #### Cite author with citation to paper:
 ```latex
